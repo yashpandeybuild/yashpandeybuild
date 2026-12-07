@@ -1,112 +1,32 @@
-&#x20;\<!-- README.md -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:38BDF8&height=210§ion=header&text=Yash%20Pandey&fontSize=54&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Cloud%20%26%20DevOps%20Enthusiast&descAlignY=63&descSize=17" width="100%" alt="Yash Pandey Header" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0EA5E9&height=230&section=header&text=Vicky%20Pandey&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Software%20Developer&descAlignY=55&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:312E81,100:0EA5E9\&height=230\&section=header\&text=Vicky%20Pandey\&fontSize=52\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=AI%20%26%20Software%20Developer\&descAlignY=55\&descSize=18)" width="100%" alt="Vicky Pandey banner"/>
-\</p>
+<p align="center">
+  <a href="https://github.com/yashpnd4">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8¢er=true&vCenter=true&width=650&lines=Hey+there!+I'm+Yash+Pandey+%F0%9F%91%8B;Full-Stack+Developer+%7C+Backend+%26+Cloud+Builder;Python+%7C+Java+%7C+React+%7C+Next.js+%7C+DevOps;Always+building%2C+shipping%2C+and+learning" alt="Typing SVG" />
+  </a>
+</p>
 
-\<h3 align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;AI%2FML+Enthusiast;Python+%26+Rust+Developer;Building+Ideas+Into+Real+Projects;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=900\&color=7AA2F7\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Student;AI%2FML+Enthusiast;Python+%26+Rust+Developer;Building+Ideas+Into+Real+Projects;Always+Learning.+Always+Building)." alt="Typing SVG"/>
-\</h3>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yashpnd4&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/yashpnd4?style=for-the-badge&color=0F172A&labelColor=1E293B&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/yashpnd4?affiliations=OWNER&style=for-the-badge&color=38BDF8&labelColor=1E293B" alt="Total Stars" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/vickyhubhai](https://github.com/vickyhubhai)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-vickyhubhai-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-vickyhubhai-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=vickyhubhai&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=vickyhubhai\&style=for-the-badge\&color=7C3AED\&label=PROFILE+VIEWS)" alt="Profile views"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/vickyhubhai?style=for-the-badge&color=0EA5E9&label=FOLLOWERS](https://img.shields.io/github/followers/vickyhubhai?style=for-the-badge\&color=0EA5E9\&label=FOLLOWERS)" alt="GitHub followers"/>
-\</p>
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="100%" />
+</p>
 
----
+## <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="26px" width="26px" /> About Me
 
-## 👨‍💻 About Me
-
-I'm **Vicky**, a Computer Science student interested in Artificial Intelligence, Machine Learning, and software engineering.
-
-I enjoy turning ideas into practical software, experimenting with emerging technologies, and building applications with a strong focus on functionality, architecture, and user experience.
-
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🐍 Working with Python and exploring Rust.
-- ⚡ Building AI-powered tools and applications.
-- 🛠️ Interested in backend systems and cross-platform development.
-- 🎯 Focused on learning, experimenting, and building better software.
-
----
-
-## ⚡ Tech Stack & Technologies
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,rust,dart,flutter&perline=8](https://skillicons.dev/icons?i=python,java,rust,dart,flutter\&perline=8)" alt="Programming languages"/>
-\</p>
-
-\<p align="center">\<b>Frontend Development\</b>\</p>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&perline=8](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap\&perline=8)" alt="Frontend technologies"/>
-\</p>
-
-\<p align="center">\<b>Backend Development\</b>\</p>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express&perline=8](https://skillicons.dev/icons?i=nodejs,express\&perline=8)" alt="Backend technologies"/>
-\</p>
-
-\<p align="center">\<b>Databases\</b>\</p>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&perline=8](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite\&perline=8)" alt="Database technologies"/>
-\</p>
-
-\<p align="center">\<b>DevOps & Cloud\</b>\</p> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins&perline=8](https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins\&perline=8)" alt="DevOps and cloud technologies"/> \</p>
-
-\<p align="center">\<b>Development Tools\</b>\</p> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio&perline=8](https://skillicons.dev/icons?i=git,github,vscode,androidstudio\&perline=8)" alt="Development tools"/> \</p>
-
----
-
-## 📊 GitHub Analytics
-
-\<p align="center">
-&#x20; \<img height="175" src="[https://github-readme-stats.vercel.app/api?username=vickyhubhai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=vickyhubhai\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics"/>
-&#x20; \<img height="175" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vickyhubhai&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=vickyhubhai\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most used languages"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=vickyhubhai&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=vickyhubhai\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
-\</p>
-
----
-
-## 📈 Contribution Activity
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=vickyhubhai&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=vickyhubhai\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="Contribution activity graph"/>
-\</p>
-
----
-
-## 🏆 GitHub Achievements
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=vickyhubhai&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6](https://github-profile-trophy.vercel.app/?username=vickyhubhai\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&column=6)" width="100%" alt="GitHub profile trophies"/>
-\</p>
-
----
-
-## 🤝 Connect With Me
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/vickyhubhai](https://github.com/vickyhubhai)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/itsvicky.root](https://instagram.com/itsvicky.root)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:thegreatlordvicky185\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<i>"The best way to predict the future is to build it."\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:312E81,100:0F172A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0EA5E9,50:312E81,100:0F172A\&height=120\&section=footer)" width="100%" alt="Footer banner"/>
-\</p>
-
+```yaml
+name: Yash Pandey
+github: yashpnd4
+role: Full-Stack & Cloud Developer
+focus:
+  - Building responsive web applications with React, Next.js & Tailwind CSS
+  - Engineering scalable APIs & services with Node.js, Express, Python & Java
+  - Managing relational & NoSQL data layers across PostgreSQL, MySQL, MongoDB & Redis
+  - Shipping containerized workloads on Docker, Kubernetes, AWS, GCP & Azure
+currently_exploring: Distributed Systems, Cloud-Native DevOps & Modern Web Architecture
